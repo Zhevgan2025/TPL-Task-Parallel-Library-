@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7163D9D-D09F-42C1-A4F8-8FC43EC5CE16}|Parallel Library.csproj|c:\\users\\dubic\\onedrive\\desktop\\c#learn\\parallel library\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7163D9D-D09F-42C1-A4F8-8FC43EC5CE16}|Parallel Library.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7163D9D-D09F-42C1-A4F8-8FC43EC5CE16}|Parallel Library.csproj|c:\\users\\dubic\\onedrive\\desktop\\c#learn\\parallel library\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7163D9D-D09F-42C1-A4F8-8FC43EC5CE16}|Parallel Library.csproj|solutionrelative:books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7163D9D-D09F-42C1-A4F8-8FC43EC5CE16}|Parallel Library.csproj|c:\\users\\dubic\\onedrive\\desktop\\c#learn\\parallel library\\xmlservice,cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7163D9D-D09F-42C1-A4F8-8FC43EC5CE16}|Parallel Library.csproj|solutionrelative:xmlservice,cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7163D9D-D09F-42C1-A4F8-8FC43EC5CE16}|Parallel Library.csproj|c:\\users\\dubic\\onedrive\\desktop\\c#learn\\parallel library\\bookscollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7163D9D-D09F-42C1-A4F8-8FC43EC5CE16}|Parallel Library.csproj|solutionrelative:bookscollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XmlService,cs.cs",
+              "DocumentMoniker": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\XmlService,cs.cs",
+              "RelativeDocumentMoniker": "XmlService,cs.cs",
+              "ToolTip": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\XmlService,cs.cs",
+              "RelativeToolTip": "XmlService,cs.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAowK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T17:48:00.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BooksCollection.cs",
+              "DocumentMoniker": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\BooksCollection.cs",
+              "RelativeDocumentMoniker": "BooksCollection.cs",
+              "ToolTip": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\BooksCollection.cs",
+              "RelativeToolTip": "BooksCollection.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T17:43:36.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\Books.cs",
+              "RelativeDocumentMoniker": "Books.cs",
+              "ToolTip": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\Books.cs",
+              "RelativeToolTip": "Books.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T17:31:55.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\dubic\\OneDrive\\Desktop\\c#learn\\Parallel Library\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T17:31:34.699Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

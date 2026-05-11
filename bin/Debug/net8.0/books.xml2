@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Book>
+    <Name>The Lord of the Rings</Name>
+    <Author>J.R.R. Tolkien</Author>
+    <Year>1954</Year>
+    <Genre>Fantasy</Genre>
+    <Publisher>George Allen &amp; Unwin</Publisher>
+  </Book>
+  <Book>
+    <Name>Animal Farm</Name>
+    <Author>George Orwell</Author>
+    <Year>1945</Year>
+    <Genre>Political Satire</Genre>
+    <Publisher>Secker &amp; Warburg</Publisher>
+  </Book>
+  <Book>
+    <Name>Dune</Name>
+    <Author>Frank Herbert</Author>
+    <Year>1965</Year>
+    <Genre>Science Fiction</Genre>
+    <Publisher>Chilton Books</Publisher>
+  </Book>
+  <Book>
+    <Name>Dracula</Name>
+    <Author>Bram Stoker</Author>
+    <Year>1897</Year>
+    <Genre>Gothic Horror</Genre>
+    <Publisher>Archibald Constable and Company</Publisher>
+  </Book>
+  <Book>
+    <Name>Frankenstein</Name>
+    <Author>Mary Shelley</Author>
+    <Year>1818</Year>
+    <Genre>Gothic Fiction</Genre>
+    <Publisher>Lackington, Hughes, Harding, Mavor &amp; Jones</Publisher>
+  </Book>
+  <Book>
+    <Name>The Picture of Dorian Gray</Name>
+    <Author>Oscar Wilde</Author>
+    <Year>1890</Year>
+    <Genre>Philosophical Fiction</Genre>
+    <Publisher>Ward, Lock and Company</Publisher>
+  </Book>
+  <Book>
+    <Name>War and Peace</Name>
+    <Author>Leo Tolstoy</Author>
+    <Year>1869</Year>
+    <Genre>Historical Novel</Genre>
+    <Publisher>The Russian Messenger</Publisher>
+  </Book>
+  <Book>
+    <Name>The Alchemist</Name>
+    <Author>Paulo Coelho</Author>
+    <Year>1988</Year>
+    <Genre>Adventure Fiction</Genre>
+    <Publisher>HarperTorch</Publisher>
+  </Book>
+  <Book>
+    <Name>The Little Prince</Name>
+    <Author>Antoine de Saint-Exupéry</Author>
+    <Year>1943</Year>
+    <Genre>Novella</Genre>
+    <Publisher>Reynal &amp; Hitchcock</Publisher>
+  </Book>
+  <Book>
+    <Name>Harry Potter and the Philosopher's Stone</Name>
+    <Author>J.K. Rowling</Author>
+    <Year>1997</Year>
+    <Genre>Fantasy</Genre>
+    <Publisher>Bloomsbury</Publisher>
+  </Book>
+</ArrayOfBook>

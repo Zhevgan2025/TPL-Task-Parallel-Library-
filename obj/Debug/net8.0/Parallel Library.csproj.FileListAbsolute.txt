@@ -1,0 +1,14 @@
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\bin\Debug\net8.0\Parallel Library.exe
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\bin\Debug\net8.0\Parallel Library.deps.json
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\bin\Debug\net8.0\Parallel Library.runtimeconfig.json
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\bin\Debug\net8.0\Parallel Library.dll
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\bin\Debug\net8.0\Parallel Library.pdb
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\Parallel Library.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\Parallel Library.AssemblyInfoInputs.cache
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\Parallel Library.AssemblyInfo.cs
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\Parallel Library.csproj.CoreCompileInputs.cache
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\Parallel Library.dll
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\refint\Parallel Library.dll
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\Parallel Library.pdb
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\Parallel Library.genruntimeconfig.cache
+C:\Users\dubic\OneDrive\Desktop\c#learn\Parallel Library\obj\Debug\net8.0\ref\Parallel Library.dll

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Book>
+    <Name>The Hobbit</Name>
+    <Author>J.R.R. Tolkien</Author>
+    <Year>1937</Year>
+    <Genre>Fantasy</Genre>
+    <Publisher>George Allen &amp; Unwin</Publisher>
+  </Book>
+  <Book>
+    <Name>1984</Name>
+    <Author>George Orwell</Author>
+    <Year>1949</Year>
+    <Genre>Dystopian</Genre>
+    <Publisher>Secker &amp; Warburg</Publisher>
+  </Book>
+  <Book>
+    <Name>Fahrenheit 451</Name>
+    <Author>Ray Bradbury</Author>
+    <Year>1953</Year>
+    <Genre>Science Fiction</Genre>
+    <Publisher>Ballantine Books</Publisher>
+  </Book>
+  <Book>
+    <Name>The Catcher in the Rye</Name>
+    <Author>J.D. Salinger</Author>
+    <Year>1951</Year>
+    <Genre>Realistic Fiction</Genre>
+    <Publisher>Little, Brown and Company</Publisher>
+  </Book>
+  <Book>
+    <Name>To Kill a Mockingbird</Name>
+    <Author>Harper Lee</Author>
+    <Year>1960</Year>
+    <Genre>Southern Gothic</Genre>
+    <Publisher>J.B. Lippincott &amp; Co.</Publisher>
+  </Book>
+  <Book>
+    <Name>Brave New World</Name>
+    <Author>Aldous Huxley</Author>
+    <Year>1932</Year>
+    <Genre>Dystopian</Genre>
+    <Publisher>Chatto &amp; Windus</Publisher>
+  </Book>
+  <Book>
+    <Name>The Great Gatsby</Name>
+    <Author>F. Scott Fitzgerald</Author>
+    <Year>1925</Year>
+    <Genre>Novel</Genre>
+    <Publisher>Charles Scribner's Sons</Publisher>
+  </Book>
+  <Book>
+    <Name>Moby-Dick</Name>
+    <Author>Herman Melville</Author>
+    <Year>1851</Year>
+    <Genre>Adventure</Genre>
+    <Publisher>Harper &amp; Brothers</Publisher>
+  </Book>
+  <Book>
+    <Name>Pride and Prejudice</Name>
+    <Author>Jane Austen</Author>
+    <Year>1813</Year>
+    <Genre>Romance</Genre>
+    <Publisher>T. Egerton</Publisher>
+  </Book>
+  <Book>
+    <Name>Crime and Punishment</Name>
+    <Author>Fyodor Dostoevsky</Author>
+    <Year>1866</Year>
+    <Genre>Psychological Fiction</Genre>
+    <Publisher>The Russian Messenger</Publisher>
+  </Book>
+</ArrayOfBook>
